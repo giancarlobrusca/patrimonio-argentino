@@ -1,0 +1,693 @@
+{
+  "generatedAt": "2026-03-27T02:23:35.754Z",
+  "total": 23,
+  "withProvince": 21,
+  "provinces": [
+    "Buenos Aires",
+    "Catamarca",
+    "Chubut",
+    "Jujuy",
+    "La Pampa",
+    "Salta",
+    "Tierra del Fuego"
+  ],
+  "artifacts": [
+    {
+      "id": "met-929437",
+      "sourceMuseum": "met",
+      "sourceId": "929437",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/929437",
+      "title": "CAYC : [gacetilla]",
+      "objectType": "Objeto",
+      "dateText": "November 3rd, 1974",
+      "dateStart": 3,
+      "dateEnd": 3,
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Buenos Aires",
+        "lat": -36.62,
+        "lng": -60.04,
+        "region": "Pampa",
+        "locality": "Buenos Aires"
+      },
+      "creditLine": "Gift of Friends of the Thomas J. Watson Library",
+      "license": "restricted"
+    },
+    {
+      "id": "met-902066",
+      "sourceMuseum": "met",
+      "sourceId": "902066",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/902066",
+      "title": "Humanario",
+      "objectType": "Objeto",
+      "dateText": "1976",
+      "dateStart": 1976,
+      "dateEnd": 1976,
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Buenos Aires",
+        "lat": -36.62,
+        "lng": -60.04,
+        "region": "Pampa",
+        "locality": "Buenos Aires"
+      },
+      "license": "restricted"
+    },
+    {
+      "id": "met-901429",
+      "sourceMuseum": "met",
+      "sourceId": "901429",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/901429",
+      "title": "Arte madí",
+      "objectType": "Objeto",
+      "dateText": "1948",
+      "dateStart": 1948,
+      "dateEnd": 1948,
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Buenos Aires",
+        "lat": -36.62,
+        "lng": -60.04,
+        "region": "Pampa",
+        "locality": "Buenos Aires"
+      },
+      "license": "restricted"
+    },
+    {
+      "id": "met-852647",
+      "sourceMuseum": "met",
+      "sourceId": "852647",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/852647",
+      "title": "A partir de cero",
+      "objectType": "Objeto",
+      "dateText": "1952–56",
+      "dateStart": 1952,
+      "dateEnd": 1956,
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Buenos Aires",
+        "lat": -36.62,
+        "lng": -60.04,
+        "region": "Pampa",
+        "locality": "Buenos Aires"
+      },
+      "creditLine": "Gift of Friends of the Thomas J. Watson Library",
+      "license": "restricted"
+    },
+    {
+      "id": "met-918233",
+      "sourceMuseum": "met",
+      "sourceId": "918233",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/918233",
+      "title": "Perla del sud",
+      "objectType": "Objeto",
+      "dateText": "[1911]",
+      "dateStart": 1911,
+      "dateEnd": 1911,
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "locality": "Bahia Blanca",
+        "lat": -38.42,
+        "lng": -63.62
+      },
+      "creditLine": "Watson Library copy: Gift of Friends of the Thomas J. Watson Library",
+      "license": "restricted"
+    },
+    {
+      "id": "met-708744",
+      "sourceMuseum": "met",
+      "sourceId": "708744",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/708744",
+      "title": "Mask",
+      "objectType": "Mask",
+      "culture": "Condorhuasi-Alamito",
+      "dateText": "400 BCE–500 CE",
+      "dateStart": -400,
+      "dateEnd": 500,
+      "medium": "Stone",
+      "classification": "Stone Sculpture",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/DP-13017-009.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-13017-009.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Catamarca",
+        "lat": -28.47,
+        "lng": -65.78,
+        "region": "NOA"
+      },
+      "creditLine": "Gift of Claudia Quentin, 2016",
+      "acquisitionDate": "2016",
+      "license": "CC0"
+    },
+    {
+      "id": "met-708745",
+      "sourceMuseum": "met",
+      "sourceId": "708745",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/708745",
+      "title": "Beaker with animal heads",
+      "objectType": "Vessel",
+      "culture": "Condorhuasi-Alamito",
+      "dateText": "500 BCE–500 CE",
+      "dateStart": -500,
+      "dateEnd": 500,
+      "medium": "Stone",
+      "classification": "Stone-Vessels",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/DP-13017-012.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-13017-012.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Catamarca",
+        "lat": -28.47,
+        "lng": -65.78,
+        "region": "NOA"
+      },
+      "creditLine": "Gift of Claudia Quentin, 2016",
+      "acquisitionDate": "2016",
+      "license": "CC0"
+    },
+    {
+      "id": "met-708746",
+      "sourceMuseum": "met",
+      "sourceId": "708746",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/708746",
+      "title": "Feline figure",
+      "objectType": "Sculpture",
+      "culture": "Condorhuasi",
+      "dateText": "500 BCE–500 CE",
+      "dateStart": -500,
+      "dateEnd": 500,
+      "medium": "Stone",
+      "classification": "Stone-Sculpture",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/DP-13017-015.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-13017-015.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Catamarca",
+        "lat": -28.47,
+        "lng": -65.78,
+        "region": "NOA"
+      },
+      "creditLine": "Gift of Claudia Quentin, 2016",
+      "acquisitionDate": "2016",
+      "license": "CC0"
+    },
+    {
+      "id": "met-708743",
+      "sourceMuseum": "met",
+      "sourceId": "708743",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/708743",
+      "title": "Mask",
+      "objectType": "Mask",
+      "culture": "Condorhuasi-Alamito",
+      "dateText": "400 BCE–500 CE",
+      "dateStart": -400,
+      "dateEnd": 500,
+      "medium": "Stone",
+      "classification": "Stone Sculpture",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/DP-13017-007.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-13017-007.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Catamarca",
+        "lat": -28.47,
+        "lng": -65.78,
+        "region": "NOA"
+      },
+      "creditLine": "Gift of Claudia Quentin, 2016",
+      "acquisitionDate": "2016",
+      "license": "CC0"
+    },
+    {
+      "id": "met-708736",
+      "sourceMuseum": "met",
+      "sourceId": "708736",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/708736",
+      "title": "Beaker with face",
+      "objectType": "Vessel",
+      "culture": "Condorhuasi-Alamito",
+      "dateText": "500 BCE–500 CE",
+      "dateStart": -500,
+      "dateEnd": 500,
+      "medium": "Stone",
+      "classification": "Stone-Vessels",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/DP-13017-001.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-13017-001.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Catamarca",
+        "lat": -28.47,
+        "lng": -65.78,
+        "region": "NOA"
+      },
+      "creditLine": "Gift of Claudia Quentin, 2016",
+      "acquisitionDate": "2016",
+      "license": "CC0"
+    },
+    {
+      "id": "met-708742",
+      "sourceMuseum": "met",
+      "sourceId": "708742",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/708742",
+      "title": "Sculpture in the shape of two figures (suplicante)",
+      "objectType": "Sculpture",
+      "culture": "Alamito",
+      "dateText": "500 BCE–500 CE",
+      "dateStart": -500,
+      "dateEnd": 500,
+      "medium": "Stone",
+      "classification": "Stone Sculpture",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/DP-13017-006.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-13017-006.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Catamarca",
+        "lat": -28.47,
+        "lng": -65.78,
+        "region": "NOA"
+      },
+      "creditLine": "Gift of Claudia Quentin, 2016",
+      "acquisitionDate": "2016",
+      "license": "CC0"
+    },
+    {
+      "id": "met-671508",
+      "sourceMuseum": "met",
+      "sourceId": "671508",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/671508",
+      "title": "Mask",
+      "objectType": "Mask",
+      "culture": "Condorhuasi-Alamito",
+      "dateText": "400 BCE–700 CE",
+      "dateStart": -400,
+      "dateEnd": 700,
+      "medium": "Stone (lapis lazuli)",
+      "classification": "Stone Sculpture",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/DP-13314-047.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-13314-047.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Catamarca",
+        "lat": -28.47,
+        "lng": -65.78,
+        "region": "NOA"
+      },
+      "creditLine": "Gift of Claudia Quentin, 2015",
+      "acquisitionDate": "2015",
+      "license": "CC0"
+    },
+    {
+      "id": "met-309145",
+      "sourceMuseum": "met",
+      "sourceId": "309145",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/309145",
+      "title": "Chisel or tupu (pin)",
+      "objectType": "Pin",
+      "culture": "Ciénaga or La Aguada",
+      "dateText": "200 BCE–850 CE",
+      "dateStart": -200,
+      "dateEnd": 850,
+      "medium": "Copper",
+      "classification": "Metal-Implements",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/vs64_228_619.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/vs64_228_619.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Catamarca",
+        "lat": -28.47,
+        "lng": -65.78,
+        "region": "NOA"
+      },
+      "creditLine": "Gift of Mr. and Mrs. Nathan Cummings, 1964",
+      "acquisitionDate": "1964",
+      "license": "CC0"
+    },
+    {
+      "id": "met-708739",
+      "sourceMuseum": "met",
+      "sourceId": "708739",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/708739",
+      "title": "Mortar with incised geometric design",
+      "objectType": "Mortar",
+      "culture": "Condorhuasi-Alamito",
+      "dateText": "500 BCE–500 CE",
+      "dateStart": -500,
+      "dateEnd": 500,
+      "medium": "Stone",
+      "classification": "Stone-Implements",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/DP-13017-003.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-13017-003.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Catamarca",
+        "lat": -28.47,
+        "lng": -65.78,
+        "region": "NOA"
+      },
+      "creditLine": "Gift of Claudia Quentin, 2016",
+      "acquisitionDate": "2016",
+      "license": "CC0"
+    },
+    {
+      "id": "met-716022",
+      "sourceMuseum": "met",
+      "sourceId": "716022",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/716022",
+      "title": "Mortar in the form of a feline",
+      "objectType": "Mortar",
+      "culture": "Alamito",
+      "dateText": "700–400 BCE",
+      "dateStart": -700,
+      "dateEnd": -400,
+      "medium": "Basalt",
+      "classification": "Stone-Vessels",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/DP-13017-014.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-13017-014.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Catamarca",
+        "lat": -28.47,
+        "lng": -65.78,
+        "region": "NOA"
+      },
+      "creditLine": "Gift of Claudia Quentin, 2016",
+      "acquisitionDate": "2016",
+      "license": "CC0"
+    },
+    {
+      "id": "met-313126",
+      "sourceMuseum": "met",
+      "sourceId": "313126",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/313126",
+      "title": "Awl punch",
+      "objectType": "Awl punch",
+      "culture": "Tierra del Fuego",
+      "dateText": "4th–16th century",
+      "dateStart": 300,
+      "dateEnd": 1600,
+      "medium": "Whalebone, ivory",
+      "classification": "Bone/Ivory-Implements",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/1979.206.928.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/1979.206.928.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Tierra del Fuego",
+        "lat": -54.43,
+        "lng": -67.74,
+        "region": "Patagonia"
+      },
+      "creditLine": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+      "acquisitionDate": "1979",
+      "license": "CC0"
+    },
+    {
+      "id": "met-313125",
+      "sourceMuseum": "met",
+      "sourceId": "313125",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/313125",
+      "title": "Lance Head",
+      "objectType": "Spear head",
+      "culture": "Tierra del Fuego",
+      "dateText": "4th–16th century",
+      "dateStart": 300,
+      "dateEnd": 1600,
+      "medium": "Whalebone, ivory",
+      "classification": "Bone/Ivory-Implements",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/original/1979.206.927.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/1979.206.927.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "province": "Tierra del Fuego",
+        "lat": -54.43,
+        "lng": -67.74,
+        "region": "Patagonia"
+      },
+      "creditLine": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+      "acquisitionDate": "1979",
+      "license": "CC0"
+    },
+    {
+      "id": "met-29322",
+      "sourceMuseum": "met",
+      "sourceId": "29322",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/29322",
+      "title": "Pair of Stirrups",
+      "objectType": "Stirrups",
+      "culture": "Argentinian",
+      "dateText": "19th century",
+      "dateStart": 1801,
+      "dateEnd": 1900,
+      "medium": "Iron alloy",
+      "classification": "Equestrian Equipment-Stirrups",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/aa/original/LC-42_50_466_467-002.jpg",
+      "thumbnailUrl": "https://images.metmuseum.org/CRDImages/aa/web-large/LC-42_50_466_467-002.jpg",
+      "currentLocation": {
+        "museum": "The Metropolitan Museum of Art",
+        "city": "New York",
+        "country": "Estados Unidos",
+        "lat": 40.7794,
+        "lng": -73.9632
+      },
+      "origin": {
+        "geographyType": "Country of Origin",
+        "lat": -38.42,
+        "lng": -63.62
+      },
+      "creditLine": "Gift of Stephen V. Grancsay, 1942",
+      "acquisitionDate": "1942",
+      "license": "CC0"
+    },
+    {
+      "id": "curated-nhm-patagotitan",
+      "sourceMuseum": "nhm-london",
+      "sourceId": "patagotitan-001",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/titanosaur.html",
+      "title": "Patagotitan mayorum (réplica del esqueleto)",
+      "objectType": "Fósil (réplica)",
+      "culture": "Paleontología",
+      "period": "Cretácico Superior (~100 Ma)",
+      "description": "Réplica de 37 metros del titanosaurio más grande jamás encontrado. El original fue excavado por el MEF (Museo Paleontológico Egidio Feruglio) en 2014.",
+      "currentLocation": {
+        "museum": "Natural History Museum",
+        "city": "Londres",
+        "country": "Reino Unido",
+        "lat": 51.4967,
+        "lng": -0.1764
+      },
+      "origin": {
+        "province": "Chubut",
+        "locality": "Cercanías de La Flecha, Chubut",
+        "region": "Patagonia",
+        "lat": -43.5,
+        "lng": -68.5
+      },
+      "license": "curated"
+    },
+    {
+      "id": "curated-kunstkamera-tilcara",
+      "sourceMuseum": "kunstkamera",
+      "sourceId": "kunstkamera-tilcara-001",
+      "sourceUrl": "https://www.kunstkamera.ru/",
+      "title": "Colección arqueológica de Pucará de Tilcara",
+      "objectType": "Cerámica y herramientas líticas",
+      "culture": "Quebrada de Humahuaca",
+      "period": "Pre-Columbian (ca. 900-1480 d.C.)",
+      "description": "Colección recolectada por J.B. Ambrosetti a principios del siglo XX. Incluye cerámica, herramientas y objetos rituales del Pucará de Tilcara.",
+      "currentLocation": {
+        "museum": "Kunstkámera (Museo de Antropología y Etnografía)",
+        "city": "San Petersburgo",
+        "country": "Rusia",
+        "lat": 59.9415,
+        "lng": 30.3045
+      },
+      "origin": {
+        "province": "Jujuy",
+        "locality": "Tilcara",
+        "region": "NOA",
+        "site": "Pucará de Tilcara",
+        "lat": -23.58,
+        "lng": -65.39
+      },
+      "license": "curated"
+    },
+    {
+      "id": "curated-kunstkamera-lapaya",
+      "sourceMuseum": "kunstkamera",
+      "sourceId": "kunstkamera-lapaya-001",
+      "sourceUrl": "https://www.kunstkamera.ru/",
+      "title": "Colección arqueológica de La Paya",
+      "objectType": "Cerámica y objetos varios",
+      "culture": "Calchaquí / Santa María",
+      "period": "Pre-Columbian",
+      "description": "Colección del sitio La Paya, Valle Calchaquí. Recolectada a inicios del siglo XX.",
+      "currentLocation": {
+        "museum": "Kunstkámera (Museo de Antropología y Etnografía)",
+        "city": "San Petersburgo",
+        "country": "Rusia",
+        "lat": 59.9415,
+        "lng": 30.3045
+      },
+      "origin": {
+        "province": "Salta",
+        "locality": "La Paya, Valle Calchaquí",
+        "region": "NOA",
+        "site": "La Paya",
+        "lat": -25.12,
+        "lng": -66.15
+      },
+      "license": "curated"
+    },
+    {
+      "id": "curated-kunstkamera-pampa",
+      "sourceMuseum": "kunstkamera",
+      "sourceId": "kunstkamera-pampa-001",
+      "sourceUrl": "https://www.kunstkamera.ru/",
+      "title": "Herramientas líticas de General Acha",
+      "objectType": "Herramientas de piedra",
+      "culture": "Pueblos originarios pampeanos",
+      "period": "Pre-Columbian",
+      "description": "27 herramientas de piedra incluyendo molinos y morteros. Colección de A.V. Frič, adquirida en 1908.",
+      "currentLocation": {
+        "museum": "Kunstkámera (Museo de Antropología y Etnografía)",
+        "city": "San Petersburgo",
+        "country": "Rusia",
+        "lat": 59.9415,
+        "lng": 30.3045
+      },
+      "origin": {
+        "province": "La Pampa",
+        "locality": "General Acha",
+        "region": "Pampa",
+        "lat": -37.38,
+        "lng": -64.6
+      },
+      "license": "curated"
+    },
+    {
+      "id": "curated-darwin-toxodon",
+      "sourceMuseum": "nhm-london",
+      "sourceId": "nhm-toxodon-001",
+      "sourceUrl": "https://www.nhm.ac.uk/",
+      "title": "Toxodon platensis (fósil recolectado por Darwin)",
+      "objectType": "Fósil",
+      "culture": "Paleontología",
+      "period": "Pleistoceno",
+      "description": "Fósil del Toxodon, una de las criaturas más extraordinarias descubiertas por Darwin durante el viaje del Beagle en Argentina (1833).",
+      "currentLocation": {
+        "museum": "Natural History Museum",
+        "city": "Londres",
+        "country": "Reino Unido",
+        "lat": 51.4967,
+        "lng": -0.1764
+      },
+      "origin": {
+        "province": "Buenos Aires",
+        "region": "Pampa",
+        "lat": -38,
+        "lng": -57.55
+      },
+      "license": "curated"
+    }
+  ]
+}

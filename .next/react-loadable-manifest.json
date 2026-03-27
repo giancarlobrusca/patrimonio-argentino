@@ -1,0 +1,16 @@
+{
+  "components\\MapSection.tsx -> ./ArgentinaMap": {
+    "id": 2343,
+    "files": [
+      "static/chunks/d0deef33.bd75b11a952a2d3d.js",
+      "static/chunks/343.c08003aba3bcdbfb.js"
+    ]
+  },
+  "components\\MapSection.tsx -> ./WorldMap": {
+    "id": 2426,
+    "files": [
+      "static/chunks/d0deef33.bd75b11a952a2d3d.js",
+      "static/chunks/426.f46e29758c88e752.js"
+    ]
+  }
+}

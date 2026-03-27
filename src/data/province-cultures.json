@@ -1,0 +1,46 @@
+{
+  "provinces": {
+    "Buenos Aires": { "lat": -36.62, "lng": -60.04, "region": "Pampa" },
+    "Catamarca": { "lat": -28.47, "lng": -65.78, "region": "NOA" },
+    "Chaco": { "lat": -26.39, "lng": -60.77, "region": "Litoral/NEA" },
+    "Chubut": { "lat": -43.30, "lng": -65.10, "region": "Patagonia" },
+    "Córdoba": { "lat": -31.42, "lng": -64.18, "region": "Centro" },
+    "Corrientes": { "lat": -28.47, "lng": -58.83, "region": "Litoral/NEA" },
+    "Entre Ríos": { "lat": -31.75, "lng": -59.65, "region": "Litoral/NEA" },
+    "Formosa": { "lat": -26.18, "lng": -58.17, "region": "Litoral/NEA" },
+    "Jujuy": { "lat": -23.32, "lng": -65.76, "region": "NOA" },
+    "La Pampa": { "lat": -37.17, "lng": -65.50, "region": "Pampa" },
+    "La Rioja": { "lat": -29.41, "lng": -66.86, "region": "Centro" },
+    "Mendoza": { "lat": -34.62, "lng": -68.50, "region": "Cuyo" },
+    "Misiones": { "lat": -27.36, "lng": -54.43, "region": "Litoral/NEA" },
+    "Neuquén": { "lat": -38.95, "lng": -70.10, "region": "Patagonia" },
+    "Río Negro": { "lat": -40.80, "lng": -67.00, "region": "Patagonia" },
+    "Salta": { "lat": -24.78, "lng": -65.41, "region": "NOA" },
+    "San Juan": { "lat": -30.87, "lng": -68.88, "region": "Cuyo" },
+    "San Luis": { "lat": -33.30, "lng": -66.34, "region": "Cuyo" },
+    "Santa Cruz": { "lat": -48.78, "lng": -69.95, "region": "Patagonia" },
+    "Santa Fe": { "lat": -31.63, "lng": -60.70, "region": "Litoral/NEA" },
+    "Santiago del Estero": { "lat": -27.80, "lng": -64.26, "region": "Centro" },
+    "Tierra del Fuego": { "lat": -54.43, "lng": -67.74, "region": "Patagonia" },
+    "Tucumán": { "lat": -26.82, "lng": -65.22, "region": "NOA" }
+  },
+  "known_sites": {
+    "Tilcara": { "lat": -23.58, "lng": -65.39, "province": "Jujuy" },
+    "Pucará de Tilcara": { "lat": -23.58, "lng": -65.39, "province": "Jujuy" },
+    "La Paya": { "lat": -25.12, "lng": -66.15, "province": "Salta" },
+    "Quilmes": { "lat": -26.47, "lng": -66.03, "province": "Tucumán" },
+    "Mar del Plata": { "lat": -38.00, "lng": -57.55, "province": "Buenos Aires" },
+    "Villa El Chocón": { "lat": -39.26, "lng": -68.78, "province": "Neuquén" },
+    "Valle Calchaquí": { "lat": -25.60, "lng": -66.00, "province": "Salta" },
+    "Quebrada de Humahuaca": { "lat": -23.20, "lng": -65.35, "province": "Jujuy" },
+    "General Acha": { "lat": -37.38, "lng": -64.60, "province": "La Pampa" }
+  },
+  "region_keywords": {
+    "NOA": ["noroeste", "northwest", "noa"],
+    "Patagonia": ["patagonia", "patagonian"],
+    "Pampa": ["pampa", "pampas", "pampean"],
+    "Cuyo": ["cuyo"],
+    "Litoral/NEA": ["litoral", "nea", "northeast", "chaco", "mesopotamia"],
+    "Centro": ["centro", "central", "sierras centrales"]
+  }
+}

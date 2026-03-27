@@ -1,0 +1,56 @@
+[
+  {
+    "id": "met",
+    "name": "The Metropolitan Museum of Art",
+    "city": "New York",
+    "country": "Estados Unidos",
+    "lat": 40.7794,
+    "lng": -73.9632,
+    "website": "https://www.metmuseum.org"
+  },
+  {
+    "id": "nhm-london",
+    "name": "Natural History Museum",
+    "city": "Londres",
+    "country": "Reino Unido",
+    "lat": 51.4967,
+    "lng": -0.1764,
+    "website": "https://www.nhm.ac.uk"
+  },
+  {
+    "id": "kunstkamera",
+    "name": "Kunstkámera (Museo de Antropología y Etnografía)",
+    "city": "San Petersburgo",
+    "country": "Rusia",
+    "lat": 59.9415,
+    "lng": 30.3045,
+    "website": "https://www.kunstkamera.ru"
+  },
+  {
+    "id": "smithsonian",
+    "name": "Smithsonian Institution",
+    "city": "Washington D.C.",
+    "country": "Estados Unidos",
+    "lat": 38.8881,
+    "lng": -77.0260,
+    "website": "https://www.si.edu"
+  },
+  {
+    "id": "vanda",
+    "name": "Victoria and Albert Museum",
+    "city": "Londres",
+    "country": "Reino Unido",
+    "lat": 51.4966,
+    "lng": -0.1722,
+    "website": "https://www.vam.ac.uk"
+  },
+  {
+    "id": "british-museum",
+    "name": "British Museum",
+    "city": "Londres",
+    "country": "Reino Unido",
+    "lat": 51.5194,
+    "lng": -0.1270,
+    "website": "https://www.britishmuseum.org"
+  }
+]

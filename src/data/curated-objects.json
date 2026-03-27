@@ -1,0 +1,133 @@
+[
+  {
+    "id": "curated-nhm-patagotitan",
+    "sourceMuseum": "nhm-london",
+    "sourceId": "patagotitan-001",
+    "title": "Patagotitan mayorum (réplica del esqueleto)",
+    "objectType": "Fósil (réplica)",
+    "culture": "Paleontología",
+    "period": "Cretácico Superior (~100 Ma)",
+    "description": "Réplica de 37 metros del titanosaurio más grande jamás encontrado. El original fue excavado por el MEF (Museo Paleontológico Egidio Feruglio) en 2014.",
+    "currentLocation": {
+      "museum": "Natural History Museum",
+      "city": "Londres",
+      "country": "Reino Unido",
+      "lat": 51.4967,
+      "lng": -0.1764
+    },
+    "origin": {
+      "province": "Chubut",
+      "locality": "Cercanías de La Flecha, Chubut",
+      "region": "Patagonia",
+      "lat": -43.50,
+      "lng": -68.50
+    },
+    "sourceUrl": "https://www.nhm.ac.uk/discover/titanosaur.html",
+    "license": "curated"
+  },
+  {
+    "id": "curated-kunstkamera-tilcara",
+    "sourceMuseum": "kunstkamera",
+    "sourceId": "kunstkamera-tilcara-001",
+    "title": "Colección arqueológica de Pucará de Tilcara",
+    "objectType": "Cerámica y herramientas líticas",
+    "culture": "Quebrada de Humahuaca",
+    "period": "Pre-Columbian (ca. 900-1480 d.C.)",
+    "description": "Colección recolectada por J.B. Ambrosetti a principios del siglo XX. Incluye cerámica, herramientas y objetos rituales del Pucará de Tilcara.",
+    "currentLocation": {
+      "museum": "Kunstkámera (Museo de Antropología y Etnografía)",
+      "city": "San Petersburgo",
+      "country": "Rusia",
+      "lat": 59.9415,
+      "lng": 30.3045
+    },
+    "origin": {
+      "province": "Jujuy",
+      "locality": "Tilcara",
+      "region": "NOA",
+      "site": "Pucará de Tilcara",
+      "lat": -23.58,
+      "lng": -65.39
+    },
+    "sourceUrl": "https://www.kunstkamera.ru/",
+    "license": "curated"
+  },
+  {
+    "id": "curated-kunstkamera-lapaya",
+    "sourceMuseum": "kunstkamera",
+    "sourceId": "kunstkamera-lapaya-001",
+    "title": "Colección arqueológica de La Paya",
+    "objectType": "Cerámica y objetos varios",
+    "culture": "Calchaquí / Santa María",
+    "period": "Pre-Columbian",
+    "description": "Colección del sitio La Paya, Valle Calchaquí. Recolectada a inicios del siglo XX.",
+    "currentLocation": {
+      "museum": "Kunstkámera (Museo de Antropología y Etnografía)",
+      "city": "San Petersburgo",
+      "country": "Rusia",
+      "lat": 59.9415,
+      "lng": 30.3045
+    },
+    "origin": {
+      "province": "Salta",
+      "locality": "La Paya, Valle Calchaquí",
+      "region": "NOA",
+      "site": "La Paya",
+      "lat": -25.12,
+      "lng": -66.15
+    },
+    "sourceUrl": "https://www.kunstkamera.ru/",
+    "license": "curated"
+  },
+  {
+    "id": "curated-kunstkamera-pampa",
+    "sourceMuseum": "kunstkamera",
+    "sourceId": "kunstkamera-pampa-001",
+    "title": "Herramientas líticas de General Acha",
+    "objectType": "Herramientas de piedra",
+    "culture": "Pueblos originarios pampeanos",
+    "period": "Pre-Columbian",
+    "description": "27 herramientas de piedra incluyendo molinos y morteros. Colección de A.V. Frič, adquirida en 1908.",
+    "currentLocation": {
+      "museum": "Kunstkámera (Museo de Antropología y Etnografía)",
+      "city": "San Petersburgo",
+      "country": "Rusia",
+      "lat": 59.9415,
+      "lng": 30.3045
+    },
+    "origin": {
+      "province": "La Pampa",
+      "locality": "General Acha",
+      "region": "Pampa",
+      "lat": -37.38,
+      "lng": -64.60
+    },
+    "sourceUrl": "https://www.kunstkamera.ru/",
+    "license": "curated"
+  },
+  {
+    "id": "curated-darwin-toxodon",
+    "sourceMuseum": "nhm-london",
+    "sourceId": "nhm-toxodon-001",
+    "title": "Toxodon platensis (fósil recolectado por Darwin)",
+    "objectType": "Fósil",
+    "culture": "Paleontología",
+    "period": "Pleistoceno",
+    "description": "Fósil del Toxodon, una de las criaturas más extraordinarias descubiertas por Darwin durante el viaje del Beagle en Argentina (1833).",
+    "currentLocation": {
+      "museum": "Natural History Museum",
+      "city": "Londres",
+      "country": "Reino Unido",
+      "lat": 51.4967,
+      "lng": -0.1764
+    },
+    "origin": {
+      "province": "Buenos Aires",
+      "region": "Pampa",
+      "lat": -38.00,
+      "lng": -57.55
+    },
+    "sourceUrl": "https://www.nhm.ac.uk/",
+    "license": "curated"
+  }
+]
